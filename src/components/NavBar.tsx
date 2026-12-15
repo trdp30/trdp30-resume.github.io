@@ -8,104 +8,20 @@ interface NavItem {
 }
 
 const navItems: NavItem[] = [
-  { path: "/", label: "Founding Engineer (Home)", color: "bg-gray-600" },
-  { path: "/default-resume", label: "Default Resume", color: "bg-gray-700" },
-  { path: "/morphic", label: "Morphic Resume", color: "bg-blue-600" },
-  { path: "/x-ai-resume", label: "xAI Resume", color: "bg-green-600" },
-  { path: "/avoma-resume", label: "Avoma Resume", color: "bg-purple-600" },
-  { path: "/arcana-resume", label: "Arcana Resume", color: "bg-orange-600" },
-  { path: "/faang-resume", label: "FAANG Resume", color: "bg-red-600" },
   {
     path: "/full-stack-resume",
-    label: "Full-Stack Resume",
+    label: "Full-Stack",
     color: "bg-indigo-600",
   },
   {
     path: "/senior-frontend-resume",
-    label: "Senior Frontend (US)",
+    label: "Senior Front-End",
     color: "bg-lime-600",
   },
   {
-    path: "/sr-full-stack-resume",
-    label: "Sr. Full Stack (UST)",
-    color: "bg-emerald-600",
-  },
-  {
-    path: "/ust-react-resume",
-    label: "UST React (Lead)",
-    color: "bg-pink-600",
-  },
-  {
-    path: "/dkv-frontend-resume",
-    label: "DKV Frontend Architect",
-    color: "bg-slate-600",
-  },
-  {
-    path: "/remote-full-stack-resume",
-    label: "Remote Full-Stack / Lead",
-    color: "bg-yellow-600",
-  },
-  {
-    path: "/affirm-frontend-resume",
-    label: "Affirm Staff Frontend",
-    color: "bg-violet-600",
-  },
-  {
-    path: "/interos-frontend-resume",
-    label: "Interos Frontend Lead",
-    color: "bg-stone-600",
-  },
-  {
-    path: "/founding-engineer-resume",
-    label: "Founding Engineer (Pune)",
-    color: "bg-green-700",
-  },
-  {
     path: "/tech-lead-resume",
-    label: "Tech Lead + Sr. Dev",
+    label: "Lead",
     color: "bg-red-700",
-  },
-  {
-    path: "/quickhyre-resume",
-    label: "Quickhyre Full-Stack (AI)",
-    color: "bg-cyan-700",
-  },
-  {
-    path: "/creditsea-resume",
-    label: "CreditSea EM Frontend",
-    color: "bg-lime-700",
-  },
-  {
-    path: "/ge-healthcare-resume",
-    label: "GE Healthcare (FE)",
-    color: "bg-pink-600",
-  },
-  { path: "/jjm-resume", label: "JJM Resume", color: "bg-amber-600" },
-  {
-    path: "/staff-engineer-resume",
-    label: "Staff / AI Resume",
-    color: "bg-cyan-600",
-  },
-  {
-    path: "/staff-engineer-lite",
-    label: "Staff / AI (Lite)",
-    color: "bg-sky-600",
-  },
-  {
-    path: "/staff-engineer-dev",
-    label: "Staff / AI (Dev)",
-    color: "bg-violet-600",
-  },
-  {
-    path: "/staff-engineer-editor",
-    label: "Staff / Editors",
-    color: "bg-fuchsia-600",
-  },
-  { path: "/light-resume", label: "Light Resume", color: "bg-teal-600" },
-  {
-    path: "/portfolio",
-    label: "Portfolio / What I Built",
-    color: "bg-rose-600",
   },
 ];
 
