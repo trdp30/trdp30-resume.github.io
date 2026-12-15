@@ -76,6 +76,11 @@ const navItems: NavItem[] = [
     color: "bg-cyan-700",
   },
   {
+    path: "/ai-training-fullstack-resume",
+    label: "AI Training Full-Stack (Contract)",
+    color: "bg-emerald-700",
+  },
+  {
     path: "/creditsea-resume",
     label: "CreditSea EM Frontend",
     color: "bg-lime-700",
