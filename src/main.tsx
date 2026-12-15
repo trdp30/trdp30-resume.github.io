@@ -8,6 +8,7 @@ import ArcanaResume from "./pages/ArcanaResume";
 import AvomaResume from "./pages/AvomaResume";
 import FAANGResume from "./pages/FAANGResume";
 import FullStackResume from "./pages/FullStackResume";
+import FullStackDeveloperResume from "./pages/FullStackDeveloperResume";
 import GEHealthcareResume from "./pages/GEHealthcareResume";
 import SrFullStackResume from "./pages/SrFullStackResume";
 import UstReactResume from "./pages/UstReactResume";
@@ -46,6 +47,10 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
           <Route path="arcana-resume" element={<ArcanaResume />} />
           <Route path="faang-resume" element={<FAANGResume />} />
           <Route path="full-stack-resume" element={<FullStackResume />} />
+          <Route
+            path="full-stack-developer-resume"
+            element={<FullStackDeveloperResume />}
+          />
           <Route
             path="senior-frontend-resume"
             element={<SeniorFrontendResume />}

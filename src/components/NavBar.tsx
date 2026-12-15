@@ -21,6 +21,11 @@ const navItems: NavItem[] = [
     color: "bg-indigo-600",
   },
   {
+    path: "/full-stack-developer-resume",
+    label: "Full-Stack Developer (Contract)",
+    color: "bg-teal-700",
+  },
+  {
     path: "/senior-frontend-resume",
     label: "Senior Frontend (US)",
     color: "bg-lime-600",
