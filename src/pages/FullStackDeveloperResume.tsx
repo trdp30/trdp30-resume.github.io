@@ -13,7 +13,7 @@ const data = {
 // The browser uses document.title as the default filename when the page is
 // printed to PDF, so set it to a role-specific filename for this position.
 const PDF_FILE_NAME =
-  "Full-Stack Developer | React, Node.js, TypeScript, SQL | 8 Years | Trideep Kumar Das";
+  "Full-Stack Developer | React, Node.js, TypeScript, PostgreSQL | Hands-On | 8 Years";
 
 export const FullStackDeveloperResume = () => {
   const contentRef = useRef<HTMLDivElement>(null);
@@ -63,8 +63,8 @@ export const FullStackDeveloperResume = () => {
             <meta itemProp="addressCountry" content="India" />
           </div>
           <p className="text-lg font-bold mb-2 text-black" itemProp="jobTitle">
-            Full-Stack Developer | Front-End &amp; Back-End · React · Node.js ·
-            TypeScript · SQL
+            Full-Stack Developer | Front-End + Back-End · React · Node.js ·
+            TypeScript · PostgreSQL
           </p>
           <div className="flex flex-wrap items-center gap-4 text-sm text-black">
             <div className="flex items-center gap-1">
@@ -157,7 +157,7 @@ export const FullStackDeveloperResume = () => {
                   d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
                 />
               </svg>
-              <span className="text-black">{data.location}</span>
+              <span className="text-black">{data.location} · Remote</span>
             </div>
           </div>
         </header>
@@ -168,30 +168,27 @@ export const FullStackDeveloperResume = () => {
             Professional Summary
           </h2>
           <p className="text-sm leading-relaxed text-black">
-            <strong>Full-Stack Developer</strong> with <strong>8 years</strong>{" "}
-            shipping <strong>production applications end-to-end</strong> — both{" "}
+            Hands-on <strong>Full-Stack Developer</strong> with{" "}
+            <strong>8 years</strong> shipping production software across the{" "}
             <strong>front-end</strong> (<strong>React</strong>,{" "}
-            <strong>TypeScript</strong>, React Native) and{" "}
-            <strong>back-end</strong> (<strong>Node.js</strong> services,{" "}
-            <strong>REST</strong> / <strong>GraphQL</strong> APIs,{" "}
-            <strong>PostgreSQL</strong>). Comfortable across{" "}
-            <strong>multiple languages</strong> — TypeScript, JavaScript,{" "}
-            <strong>SQL / PL&#47;pgSQL</strong>, and Kotlin (native Android) — and
-            at home <strong>reading and contributing to unfamiliar codebases</strong>,
-            understanding the architecture of a complete system before changing it.
-            Strong, methodical <strong>debugger</strong>: I{" "}
-            <strong>trace requests and data across the browser, front-end,
-            APIs, services, databases, and external integrations</strong> to
-            isolate the real failure. Currently <strong>Founder</strong> at{" "}
-            <strong>LocalityAI (Veerluit Pvt Ltd)</strong>, where I architected
-            and built an AI-native product solo; previously{" "}
-            <strong>Staff Engineer &amp; Tech Lead</strong> at Talview. Heavy
-            daily use of AI coding tools paired with disciplined{" "}
-            <strong>review of AI-generated code</strong> for{" "}
-            <strong>correctness, completeness, performance, security, and
-            maintainability</strong>. Delivered <strong>40% faster load times</strong>,{" "}
-            <strong>85%+ test coverage</strong>, and{" "}
-            <strong>70% fewer production bugs</strong>.
+            <strong>TypeScript</strong>, React Native) and the{" "}
+            <strong>back-end</strong> (<strong>Node.js</strong>,{" "}
+            <strong>REST / GraphQL</strong> APIs, <strong>PostgreSQL</strong>). I{" "}
+            <strong>write production code daily</strong> and work comfortably
+            inside <strong>large, unfamiliar codebases</strong> — at Talview I
+            developed and maintained the company&rsquo;s{" "}
+            <strong>flagship product, its largest codebase</strong>, and led its{" "}
+            <strong>Ember.js → React migration</strong> while it kept shipping. A{" "}
+            methodical <strong>debugger</strong>: I trace a request across the{" "}
+            <strong>browser, front-end state, API contracts, services, the
+            database, and external integrations</strong> to find the real cause.
+            Currently <strong>Founder</strong> at LocalityAI, where I built an
+            AI-native product end-to-end (React Native + web + Node.js over
+            PostgreSQL). Fluent across{" "}
+            <strong>TypeScript, JavaScript, SQL</strong>, and native Android
+            (Kotlin), and disciplined about{" "}
+            <strong>reviewing AI-generated code</strong> for correctness,
+            security, and maintainability before it ships.
           </p>
         </section>
 
@@ -207,105 +204,50 @@ export const FullStackDeveloperResume = () => {
           <meta itemProp="name" content="Technical Skills" />
           <div className="text-sm text-black space-y-0.5">
             <p>
-              <span className="font-semibold">Languages:</span>{" "}
-              <span itemProp="itemListElement">
-                TypeScript, JavaScript (ES6+), SQL / PL&#47;pgSQL, HTML5, CSS3,
-                Kotlin (native Android modules)
-              </span>
+              <span className="font-semibold">Languages:</span> TypeScript,
+              JavaScript (ES6+), SQL / PL&#47;pgSQL, HTML5, CSS3, Kotlin (native
+              Android)
             </p>
             <p>
-              <span className="font-semibold">Front-End:</span>{" "}
-              <span itemProp="itemListElement">
-                React, React Native, Redux Toolkit / RTK Query, React Query,
-                Context API, Module Federation, Tailwind CSS, Responsive &amp;
-                Accessible UI, browser application state
-              </span>
+              <span className="font-semibold">Front-End:</span> React, React
+              Native, Redux / RTK Query, React Query, Context API, Module
+              Federation, Tailwind CSS, Shadcn/ui, Radix UI
             </p>
             <p>
-              <span className="font-semibold">Back-End:</span>{" "}
-              <span itemProp="itemListElement">
-                Node.js (Express, Hono, Fastify), REST &amp; GraphQL (Hasura)
-                APIs, API contract design, microservices, Prisma, server-side
-                auth &amp; business logic
-              </span>
+              <span className="font-semibold">Back-End:</span> Node.js (Express,
+              Hono, Fastify), REST &amp; GraphQL (Hasura) APIs, API contract
+              design, microservices, Prisma
             </p>
             <p>
               <span className="font-semibold">Databases &amp; Persistence:</span>{" "}
-              <span itemProp="itemListElement">
-                PostgreSQL, pgvector, PostGIS, Firebase, DB triggers,
-                multi-tenant data isolation, data modeling &amp; migrations
-              </span>
+              PostgreSQL, pgvector, Firebase, DB triggers, multi-tenant data
+              isolation, data modeling &amp; migrations
             </p>
             <p>
               <span className="font-semibold">
                 APIs, Auth &amp; Integration:
               </span>{" "}
-              <span itemProp="itemListElement">
-                REST / GraphQL / WebSocket, OAuth2 / OIDC (WorkOS AuthKit), JWT /
-                RBAC, third-party integrations (Razorpay, Contentful), webhooks
-              </span>
-            </p>
-            <p>
-              <span className="font-semibold">
-                Cloud, Deployment &amp; Networking:
-              </span>{" "}
-              <span itemProp="itemListElement">
-                GCP (Cloud Run), Docker, Git, GitHub Actions, CI/CD, HTTP /
-                networking, environment &amp; secrets configuration
-              </span>
+              REST / GraphQL / WebSocket / SSE, OAuth2 / OIDC (WorkOS AuthKit),
+              JWT / RBAC, third-party integrations (Razorpay, Contentful,
+              geocoding)
             </p>
             <p>
               <span className="font-semibold">
                 Debugging, Testing &amp; Observability:
               </span>{" "}
-              <span itemProp="itemListElement">
-                Full-stack request tracing, Jest, React Testing Library,
-                Playwright, Cypress, Vitest, Sentry, OpenTelemetry
-              </span>
+              Full-stack request tracing, Jest, React Testing Library,
+              Playwright, Cypress, Sentry, OpenTelemetry
+            </p>
+            <p>
+              <span className="font-semibold">Cloud &amp; DevOps:</span> GCP
+              (Cloud Run), Docker, Git, GitHub Actions, CI/CD
             </p>
             <p>
               <span className="font-semibold">AI Tooling &amp; Code Review:</span>{" "}
-              <span itemProp="itemListElement">
-                Reviewing AI-generated code (correctness, security, performance,
-                maintainability), Claude Code, Cursor, Codex, MCP &amp; RAG agents
-              </span>
+              Reviewing AI-generated code (correctness, security, performance,
+              maintainability), Claude Code, Cursor, MCP &amp; RAG agents
             </p>
           </div>
-        </section>
-
-        {/* Full-Stack Strengths — mapped to the role */}
-        <section className="mb-2 pb-2 border-b border-black">
-          <h2 className="text-lg font-bold mb-1 text-black uppercase">
-            Full-Stack Strengths
-          </h2>
-          <ul className="list-disc list-inside text-sm space-y-0.5 text-black">
-            <li>
-              <strong>End-to-end feature delivery</strong> — implement
-              user-facing features together with the{" "}
-              <strong>services, APIs, and data models</strong> that back them,
-              owning the slice from UI to database.
-            </li>
-            <li>
-              <strong>Cross-stack tracing &amp; debugging</strong> — follow a
-              request from the <strong>browser</strong> through{" "}
-              <strong>front-end state</strong>, <strong>API contracts</strong>,{" "}
-              <strong>services</strong>, <strong>persistence</strong>, and{" "}
-              <strong>external integrations</strong> to find and fix the root
-              cause of failures.
-            </li>
-            <li>
-              <strong>Works in unfamiliar codebases</strong> — comfortable
-              dropping into an existing repository, mapping its{" "}
-              <strong>architecture</strong>, and making safe, correct changes in
-              languages and frameworks I did not write.
-            </li>
-            <li>
-              <strong>Reviews AI-generated solutions</strong> — evaluate
-              AI-written code for <strong>correctness, completeness,
-              performance, security, and maintainability</strong> before it
-              ships, retaining full human ownership of quality.
-            </li>
-          </ul>
         </section>
 
         {/* Professional Experience */}
@@ -332,45 +274,45 @@ export const FullStackDeveloperResume = () => {
               </span>
             </div>
             <p className="text-sm font-semibold text-black mb-1">
-              LocalityAI (Veerluit Pvt Ltd) — Bengaluru, India (Remote)
+              LocalityAI (Veerluit Pvt Ltd)
             </p>
 
             <ul className="list-disc list-inside text-sm space-y-1 text-black">
               <li>
-                Architected and built an AI-native, multi-tenant SaaS{" "}
-                <strong>end-to-end, solo</strong> — a{" "}
-                <strong>React Native</strong> app (live on Google Play) and a{" "}
-                <strong>Module Federation</strong> web super-app, backed by{" "}
-                <strong>Node.js</strong> (Express, Hono, Fastify) services.
+                <strong>Write production code daily</strong>; architected and
+                built an AI-native, multi-tenant SaaS{" "}
+                <strong>end-to-end</strong> — a <strong>React Native</strong> app
+                (on Google Play), a <strong>Module Federation</strong> web app,
+                and <strong>Node.js</strong> (Express, Hono, Fastify) services
+                over <strong>PostgreSQL</strong>.
               </li>
               <li>
-                Designed the back-end and its{" "}
-                <strong>API contracts</strong> — <strong>GraphQL</strong> and{" "}
-                <strong>REST</strong> APIs (Hasura) over{" "}
-                <strong>PostgreSQL</strong> with <strong>Prisma</strong>, and{" "}
-                <strong>10+ containerized microservices</strong> on{" "}
-                <strong>Docker</strong> / <strong>GCP Cloud Run</strong> with{" "}
-                <strong>GitHub Actions</strong> deployment.
+                Built the agentic booking surface across the{" "}
+                <strong>full stack</strong>: a request flows from the{" "}
+                <strong>browser</strong> through <strong>SSE</strong>, an{" "}
+                <strong>MCP tool layer</strong>, services, a{" "}
+                <strong>Hasura supergraph over Postgres</strong>, and{" "}
+                <strong>external geocoding APIs</strong> (Nominatim → Google →
+                Mapbox fallback) — validating every tool boundary with{" "}
+                <strong>Zod</strong> so a bad field becomes a typed rejection,
+                not a broken query.
               </li>
               <li>
                 Implemented <strong>authentication</strong> as an{" "}
-                <strong>OAuth 2.1 resource server</strong> — OAuth2 / OIDC via{" "}
-                <strong>WorkOS AuthKit</strong> with JWT verification against
-                JWKS and issuer / audience / scope validation — plus{" "}
-                <strong>JWT / RBAC</strong> and secure in-app{" "}
-                <strong>payments (Razorpay)</strong>.
+                <strong>OAuth 2.1 resource server</strong> (OAuth2 / OIDC via{" "}
+                <strong>WorkOS AuthKit</strong> — JWT verified against JWKS with
+                issuer / audience / scope), plus <strong>JWT / RBAC</strong> and
+                secure in-app <strong>payments (Razorpay)</strong>, enforcing
+                tenant isolation at the <strong>row level</strong>, not in the
+                prompt.
               </li>
               <li>
-                Operate the live system end-to-end: diagnose issues across{" "}
+                Operate the live system end-to-end — diagnosing failures across{" "}
                 <strong>application state, networking, persistence, and
-                deployment</strong>, with observability via{" "}
-                <strong>Sentry</strong> and <strong>OpenTelemetry</strong>.
-              </li>
-              <li>
-                Build an <strong>agentic AI layer</strong> (MCP tool ecosystem,
-                RAG over pgvector) and routinely{" "}
-                <strong>review AI-generated code</strong> for correctness,
-                security, and maintainability before merging.
+                deployment</strong> (10+ <strong>Cloud Run</strong> services,
+                CI/CD), with <strong>Sentry</strong> and{" "}
+                <strong>OpenTelemetry</strong> — and routinely{" "}
+                <strong>review AI-generated code</strong> before merging.
               </li>
             </ul>
           </div>
@@ -386,7 +328,7 @@ export const FullStackDeveloperResume = () => {
                 className="text-base font-semibold text-black"
                 itemProp="jobTitle"
               >
-                Staff Engineer &amp; Tech Lead (Full-Stack)
+                Staff Software Engineer (Full-Stack)
               </h3>
               <span className="text-sm text-black font-medium">
                 June 2018 - May 2026
@@ -398,133 +340,57 @@ export const FullStackDeveloperResume = () => {
               itemType="https://schema.org/Organization"
             >
               <p className="text-sm font-semibold text-black mb-1" itemProp="name">
-                Talview — Bengaluru, India (Remote, distributed global teams)
+                Talview — Bengaluru, India (Fully remote, distributed global
+                teams)
               </p>
             </div>
 
             <ul className="list-disc list-inside text-sm space-y-1 text-black">
               <li>
-                Built and scaled modern <strong>React / TypeScript</strong> web
-                applications serving thousands of concurrent users, developing
-                and consuming <strong>REST</strong> and <strong>GraphQL</strong>{" "}
-                APIs on a <strong>Node.js</strong> back-end.
+                Developed and maintained <strong>Talview&rsquo;s flagship
+                product — its largest codebase</strong> — building{" "}
+                <strong>React / TypeScript</strong> products and{" "}
+                <strong>Node.js REST / GraphQL APIs</strong> hands-on alongside
+                the team.
               </li>
               <li>
-                Routinely <strong>traced defects across the full stack</strong>{" "}
-                — browser, front-end state, API contracts, services, and the
-                database — to diagnose failures in{" "}
-                <strong>authentication, persistence, and networking</strong>.
+                Led the <strong>Ember.js → React micro-frontend migration</strong>{" "}
+                (<strong>Module Federation / Rspack</strong>,{" "}
+                <strong>Nx monorepo</strong>) as an incremental{" "}
+                <strong>strangler</strong> while the product kept shipping —
+                hand-rolling the routing, shared-dependency, and state-boundary
+                patterns and keeping both frameworks{" "}
+                <strong>debuggable</strong> through coexistence.
               </li>
               <li>
-                Led migration from legacy <strong>Ember.js</strong> to a{" "}
-                <strong>React / TypeScript micro-frontend</strong> architecture
-                (<strong>Module Federation</strong>, <strong>Nx monorepo</strong>
-                ), requiring deep work inside a large existing codebase and
-                improving development velocity by <strong>35%</strong>.
+                Built a <strong>real-time proctoring pipeline</strong> —{" "}
+                <strong>WebRTC</strong>, <strong>HLS</strong> / video.js, and{" "}
+                <strong>WebSocket</strong> — monitoring thousands of concurrent
+                sessions at low latency, debugging failures across networking,
+                media, and application state.
               </li>
               <li>
-                Delivered real-time proctoring experiences with{" "}
-                <strong>WebRTC</strong>, <strong>HLS streaming</strong>, and{" "}
-                <strong>WebSocket</strong>, and resilient{" "}
-                <strong>direct-to-S3 multipart uploads</strong> (98% success
-                rate) with retry logic.
+                Built content-driven React UIs backed by{" "}
+                <strong>headless CMS (Contentful)</strong> via Delivery /
+                Preview / GraphQL APIs, a block-based content creator (BlockNote
+                / ProseMirror), and a <strong>Storybook</strong> component
+                library on Radix / Shadcn/ui.
               </li>
               <li>
-                Drove <strong>40% faster load times</strong>,{" "}
+                Delivered <strong>40% faster load times</strong>,{" "}
                 <strong>85%+ test coverage</strong>, and{" "}
-                <strong>70% fewer production bugs</strong> through performance
-                work, testing, and <strong>CI/CD</strong> automation.
-              </li>
-              <li>
-                <strong>Led and mentored a team of 7-10 engineers</strong>, set
-                coding standards, and ran <strong>code reviews</strong> (5,590
-                GitHub contributions in 2024, highest in the organization).
+                <strong>70% fewer production bugs</strong>; set coding and
+                code-review standards and ran reviews across the team (
+                <strong>5,590 GitHub contributions</strong> in 2024, highest in
+                the organization).
               </li>
             </ul>
           </div>
-        </section>
-
-        {/* Selected Projects */}
-        <section className="mb-2 pb-2 border-b border-black">
-          <h2 className="text-lg font-bold mb-1 text-black uppercase">
-            Selected Projects
-          </h2>
-
-          <div className="mb-2">
-            <div className="flex flex-wrap items-baseline gap-2 mb-0.5">
-              <h3 className="text-base font-semibold text-black">
-                Multi-Tenant Appointment Booking Platform
-              </h3>
-              <span className="text-xs text-black italic">
-                React, Module Federation, Node.js, Hasura, PostgreSQL
-              </span>
-            </div>
-            <ul className="list-disc list-inside text-sm space-y-0.5 text-black ml-2">
-              <li>
-                Built front-end and back-end together — a{" "}
-                <strong>Module Federation</strong> UI plus a{" "}
-                <strong>Node.js / Hasura</strong> API over{" "}
-                <strong>PostgreSQL</strong> with{" "}
-                <strong>triggers</strong> for automatic queue position
-                calculation and tenant-isolated data.
-              </li>
-            </ul>
-          </div>
-
-          <div className="mb-1">
-            <div className="flex flex-wrap items-baseline gap-2 mb-0.5">
-              <h3 className="text-base font-semibold text-black">
-                Jatayat — Real-Time Transportation Tracking
-              </h3>
-              <span className="text-xs text-black italic">
-                React Native, Kotlin (native Android), GraphQL, Firebase,
-                PostgreSQL
-              </span>
-            </div>
-            <ul className="list-disc list-inside text-sm space-y-0.5 text-black ml-2">
-              <li>
-                Built cross-platform mobile apps with a{" "}
-                <strong>GraphQL</strong> back-end and sub-second live location
-                updates, dropping into <strong>native Android (Kotlin)</strong>{" "}
-                modules where platform APIs required it.
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        {/* Key Achievements */}
-        <section
-          className="mb-2 pb-2 border-b border-black"
-        >
-          <h2 className="text-lg font-bold mb-1 text-black uppercase">
-            Key Achievements
-          </h2>
-          <ul className="list-disc list-inside text-sm space-y-0.5 text-black">
-            <li>
-              Founded and <strong>solo-built</strong> an AI-native SaaS product
-              from idea to production (front-end, back-end, data, and infra),
-              live on the Google Play Store.
-            </li>
-            <li>
-              <strong>5,590 GitHub contributions</strong> in 2024 — highest in
-              the organization.
-            </li>
-            <li>
-              Multiple engineering awards: Production Engineering Champion,
-              Annual Champion, and Engineering Champion.
-            </li>
-            <li>
-              <strong>40% faster load times</strong>,{" "}
-              <strong>85%+ test coverage</strong>, and{" "}
-              <strong>70% fewer production bugs</strong> across React / Node.js
-              products.
-            </li>
-          </ul>
         </section>
 
         {/* Education */}
         <section
-          className="relative"
+          className="mb-2 pb-2 border-b border-black"
           itemScope
           itemType="https://schema.org/EducationalOccupationalCredential"
         >
@@ -543,6 +409,39 @@ export const FullStackDeveloperResume = () => {
               {" | 2015 - 2018"}
             </p>
           </div>
+        </section>
+
+        {/* Key Achievements */}
+        <section className="relative">
+          <h2 className="text-lg font-bold mb-1 text-black uppercase">
+            Key Achievements
+          </h2>
+          <ul className="list-disc list-inside text-sm space-y-0.5 text-black">
+            <li>
+              Founded and <strong>solo-built</strong> an AI-native product
+              (React Native + web + Node.js over PostgreSQL), live on the Google
+              Play Store.
+            </li>
+            <li>
+              Developed and maintained <strong>Talview&rsquo;s flagship
+              product</strong> and led its <strong>Ember.js → React
+              migration</strong> while it kept shipping.
+            </li>
+            <li>
+              <strong>5,590 GitHub contributions</strong> in 2024 — highest in
+              the organization.
+            </li>
+            <li>
+              Multiple <strong>Engineering Champion</strong> awards (Production
+              Engineering Champion and Annual Champion).
+            </li>
+            <li>
+              <strong>40% faster load times</strong>,{" "}
+              <strong>85%+ test coverage</strong>, and{" "}
+              <strong>70% fewer production bugs</strong> across React / Node.js
+              products.
+            </li>
+          </ul>
         </section>
       </div>
     </div>
