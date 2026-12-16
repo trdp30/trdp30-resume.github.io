@@ -1,16 +1,29 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import DownloadButton from "../components/DownloadButton";
 
-let data = {
+const data = {
   name: "Trideep Kumar Das",
   email: "trdp30@gmail.com",
   phone: "9706055724",
   location: "Bengaluru, India",
 };
 
+// The browser uses document.title as the default filename when the page is
+// printed to PDF, so set it to a role-specific filename for this position.
+const PDF_FILE_NAME =
+  "Full-Stack Developer | React, Node.js, TypeScript, PostgreSQL | 8 Years | Trideep Kumar Das";
+
 export const FullStackResume = () => {
   const contentRef = useRef<HTMLDivElement>(null);
   const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    const previousTitle = document.title;
+    document.title = PDF_FILE_NAME;
+    return () => {
+      document.title = previousTitle;
+    };
+  }, []);
 
   const handleDownloadPDF = async () => {
     setLoading(true);
@@ -51,7 +64,8 @@ export const FullStackResume = () => {
             className="text-lg font-bold mb-2 text-black"
             itemProp="jobTitle"
           >
-            Full-Stack Developer | Frontend Focused | 7.5+ Years Building Scalable Systems
+            Full-Stack Developer | Frontend-Focused · React · Node.js ·
+            TypeScript | 8 Years
           </p>
           <div className="flex flex-wrap items-center gap-4 text-sm text-black">
             <div className="flex items-center gap-1">
@@ -151,18 +165,32 @@ export const FullStackResume = () => {
 
         {/* Professional Summary - Full-Stack Style */}
         <section className="mb-2 pb-2 border-b border-black">
-          <h2 className="text-xl font-bold mb-1 text-black">
-            Summary
-          </h2>
+          <h2 className="text-xl font-bold mb-1 text-black">Summary</h2>
           <p className="text-sm leading-relaxed text-black">
-            <strong>Full-Stack Developer</strong> with <strong>7.5+ years</strong> of experience building 
-            <strong> end-to-end web applications</strong> across SaaS and enterprise platforms, with a strong focus on 
-            <strong> frontend architecture</strong> and <strong>user experience</strong>. Currently serving as <strong>Staff Frontend Engineer</strong> at Talview, 
-            leading a team of <strong>7-10 engineers</strong> and driving full-stack initiatives from design to production deployment. 
-            Expert in <strong>React</strong>, <strong>TypeScript</strong>, <strong>Node.js</strong>, <strong>GraphQL</strong>, <strong>PostgreSQL</strong>, 
-            <strong> RESTful APIs</strong>, <strong>Express.js</strong>, and <strong>serverless architectures</strong>. Delivered measurable impact: 
-            <strong> 40% performance improvement</strong>, <strong>30% user engagement boost</strong>, and <strong>85%+ test coverage</strong>. 
-            Recognized for <strong>technical leadership</strong>, <strong>cross-functional collaboration</strong>, and <strong>mentorship excellence</strong>.
+            <strong>Full-Stack Developer</strong> with <strong>8 years</strong>{" "}
+            building <strong>end-to-end web applications</strong> across SaaS and
+            enterprise platforms, with a strong focus on{" "}
+            <strong>frontend architecture</strong> and{" "}
+            <strong>user experience</strong>. Currently <strong>Founder</strong>{" "}
+            at <strong>LocalityAI (Veerluit Pvt Ltd)</strong>, building an
+            AI-native product end-to-end (<strong>React Native</strong> + web +{" "}
+            <strong>Node.js</strong>); previously{" "}
+            <strong>Staff Frontend Engineer</strong> at Talview, where I led a
+            team of <strong>7-10 engineers</strong> and drove full-stack
+            initiatives from design to production. Expert in{" "}
+            <strong>React</strong>, <strong>TypeScript</strong>,{" "}
+            <strong>Node.js</strong> (Express, Hono, Fastify),{" "}
+            <strong>GraphQL</strong>, <strong>PostgreSQL</strong>,{" "}
+            <strong>RESTful APIs</strong>, and{" "}
+            <strong>serverless / microservice architectures</strong> on{" "}
+            <strong>GCP</strong>. Delivered measurable impact:{" "}
+            <strong>40% faster load times</strong>,{" "}
+            <strong>60% lower server load</strong>,{" "}
+            <strong>85%+ test coverage</strong>, and{" "}
+            <strong>70% fewer production bugs</strong>. Recognized for{" "}
+            <strong>technical leadership</strong>,{" "}
+            <strong>cross-functional collaboration</strong>, and{" "}
+            <strong>mentorship</strong>.
           </p>
         </section>
 
@@ -172,69 +200,102 @@ export const FullStackResume = () => {
           itemScope
           itemType="https://schema.org/ItemList"
         >
-          <h2 className="text-xl font-bold mb-1 text-black">
-            Technical Skills
-          </h2>
+          <h2 className="text-xl font-bold mb-1 text-black">Technical Skills</h2>
           <meta itemProp="name" content="Technical Skills" />
           <div className="text-sm text-black space-y-0.5">
             <p>
-              <span className="font-semibold">Frontend Languages & Frameworks:</span>{" "}
+              <span className="font-semibold">
+                Frontend Languages &amp; Frameworks:
+              </span>{" "}
               <span itemProp="itemListElement">
-                React, React Native, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Ember.js, Backbone.js
+                React, React Native, TypeScript, JavaScript (ES6+), HTML5, CSS3,
+                Tailwind CSS, Ember.js (legacy)
               </span>
             </p>
             <p>
-              <span className="font-semibold">Backend & Server Technologies:</span>{" "}
+              <span className="font-semibold">
+                Backend &amp; Server Technologies:
+              </span>{" "}
               <span itemProp="itemListElement">
-                Node.js, Express.js, GraphQL, REST API, Hasura, Hasura DDN, Serverless Functions, Lambda Connectors, Google Cloud Run
+                Node.js, Express.js, Hono, Fastify, GraphQL, REST API, Hasura,
+                Hasura DDN, Prisma, Serverless Functions, Lambda Connectors,
+                Microservices, Google Cloud Run
               </span>
             </p>
             <p>
-              <span className="font-semibold">Databases & Data Management:</span>{" "}
+              <span className="font-semibold">
+                Databases &amp; Data Management:
+              </span>{" "}
               <span itemProp="itemListElement">
-                PostgreSQL, Firebase, Prisma ORM, Database Triggers, Multi-tenant Data Isolation
+                PostgreSQL, pgvector, Firebase, Prisma ORM, Database Triggers,
+                Multi-tenant Data Isolation
               </span>
             </p>
             <p>
-              <span className="font-semibold">State Management & Architecture:</span>{" "}
+              <span className="font-semibold">
+                State Management &amp; Architecture:
+              </span>{" "}
               <span itemProp="itemListElement">
-                Redux, Redux-Saga, RTK Query, Context API, Micro-Frontend, Module Federation, Monorepo, Component-Based Architecture
+                Redux, Redux-Saga, RTK Query, Context API, Micro-Frontend, Module
+                Federation, Monorepo (Nx), Component-Based Architecture
               </span>
             </p>
             <p>
-              <span className="font-semibold">Performance & Optimization:</span>{" "}
+              <span className="font-semibold">Performance &amp; Optimization:</span>{" "}
               <span itemProp="itemListElement">
-                Code Splitting, Lazy Loading, Webpack, Bundle Optimization, Caching Strategies, Performance Profiling
+                Code Splitting, Lazy Loading, Webpack, Bundle Optimization,
+                Caching Strategies, Performance Profiling, Core Web Vitals
               </span>
             </p>
             <p>
-              <span className="font-semibold">Testing & Quality:</span>{" "}
+              <span className="font-semibold">Testing &amp; Quality:</span>{" "}
               <span itemProp="itemListElement">
-                Jest, React Testing Library, Cypress, Unit Testing, Integration Testing, E2E Testing
+                Jest, React Testing Library, Playwright, Cypress, Vitest,
+                Unit / Integration / E2E Testing
               </span>
             </p>
             <p>
-              <span className="font-semibold">Real-time & Communication:</span>{" "}
+              <span className="font-semibold">Auth &amp; Security:</span>{" "}
               <span itemProp="itemListElement">
-                WebSocket, WebRTC, Real-time Subscriptions, Apollo Client, Firebase Realtime
+                OAuth2 / OIDC (WorkOS AuthKit), JWT / RBAC, XSS/CSRF mitigation,
+                CSP, secure token handling
               </span>
             </p>
             <p>
-              <span className="font-semibold">DevOps & Infrastructure:</span>{" "}
+              <span className="font-semibold">Real-time &amp; Communication:</span>{" "}
               <span itemProp="itemListElement">
-                Docker, CI/CD, GitHub Actions, Git, Nx Monorepo, Microservices Architecture
+                WebSocket, WebRTC, SSE, Real-time Subscriptions, Apollo Client,
+                Firebase Realtime
               </span>
             </p>
             <p>
-              <span className="font-semibold">Mobile & Native:</span>{" "}
+              <span className="font-semibold">
+                DevOps, Cloud &amp; Observability:
+              </span>{" "}
               <span itemProp="itemListElement">
-                React Native, Native Android (Kotlin), Geospatial Calculations, Background Processing
+                Docker, CI/CD, GitHub Actions, Git, GCP (Cloud Run), Sentry,
+                OpenTelemetry
               </span>
             </p>
             <p>
-              <span className="font-semibold">AI/LLM Development Tools:</span>{" "}
+              <span className="font-semibold">Content &amp; Integrations:</span>{" "}
               <span itemProp="itemListElement">
-                Cursor, Codex, Windsurf, Claude Code
+                Contentful / headless CMS (Delivery, Preview, GraphQL APIs),
+                Razorpay payments, SEO, Localization / i18n
+              </span>
+            </p>
+            <p>
+              <span className="font-semibold">Mobile &amp; Native:</span>{" "}
+              <span itemProp="itemListElement">
+                React Native, Native Android (Kotlin), Geospatial Calculations,
+                Background Processing
+              </span>
+            </p>
+            <p>
+              <span className="font-semibold">AI / LLM Development:</span>{" "}
+              <span itemProp="itemListElement">
+                LLM / Agentic Apps (MCP, RAG), AI code review; Cursor, Codex,
+                Claude Code
               </span>
             </p>
           </div>
@@ -246,6 +307,60 @@ export const FullStackResume = () => {
             Professional Experience
           </h2>
 
+          {/* LocalityAI / Veerluit */}
+          <div
+            className="mb-2"
+            itemScope
+            itemType="https://schema.org/OrganizationRole"
+          >
+            <div className="flex justify-between items-start mb-0.5">
+              <h3
+                className="text-lg font-semibold text-black"
+                itemProp="jobTitle"
+              >
+                Founder &amp; Full-Stack Engineer
+              </h3>
+              <span className="text-sm text-black font-medium">
+                June 2026 - Present
+              </span>
+            </div>
+            <p className="text-base font-semibold text-black mb-1">
+              LocalityAI (Veerluit Pvt Ltd)
+            </p>
+            <ul className="list-disc list-inside text-sm space-y-1 text-black">
+              <li>
+                Founded and <strong>solo-built</strong> an AI-native,
+                multi-tenant SaaS <strong>end-to-end</strong> — a{" "}
+                <strong>React Native</strong> app (live on Google Play) and a{" "}
+                <strong>Module Federation</strong> web super-app, with{" "}
+                <strong>Node.js</strong> (Express, Hono, Fastify) services.
+              </li>
+              <li>
+                Designed and shipped the backend —{" "}
+                <strong>GraphQL</strong> and <strong>REST APIs</strong> (Hasura)
+                over <strong>PostgreSQL</strong> with <strong>Prisma</strong>,
+                and <strong>10+ containerized microservices</strong> on{" "}
+                <strong>Docker</strong> / <strong>GCP Cloud Run</strong> with{" "}
+                <strong>GitHub Actions</strong> CI/CD.
+              </li>
+              <li>
+                Built an <strong>AI / GenAI layer</strong> — a Model Context
+                Protocol (MCP) tool ecosystem and an agentic LLM chat server with{" "}
+                <strong>RAG</strong> over <strong>pgvector</strong>.
+              </li>
+              <li>
+                Implemented <strong>OAuth2 / OIDC</strong> authentication (
+                <strong>WorkOS AuthKit</strong>) as an{" "}
+                <strong>OAuth 2.1 resource server</strong>, with{" "}
+                <strong>JWT / RBAC</strong> and secure in-app{" "}
+                <strong>payments (Razorpay)</strong>; operate production with
+                observability via <strong>Sentry</strong> and{" "}
+                <strong>OpenTelemetry</strong>.
+              </li>
+            </ul>
+          </div>
+
+          {/* Talview */}
           <div
             className="mb-2"
             itemScope
@@ -259,7 +374,7 @@ export const FullStackResume = () => {
                 Staff Frontend Engineer
               </h3>
               <span className="text-sm text-black font-medium">
-                June 2018 - Present
+                June 2018 - May 2026
               </span>
             </div>
             <div
@@ -267,7 +382,10 @@ export const FullStackResume = () => {
               itemScope
               itemType="https://schema.org/Organization"
             >
-              <p className="text-base font-semibold text-black mb-1" itemProp="name">
+              <p
+                className="text-base font-semibold text-black mb-1"
+                itemProp="name"
+              >
                 Talview
               </p>
               <meta itemProp="name" content="Talview" />
@@ -286,76 +404,100 @@ export const FullStackResume = () => {
                   <span itemProp="addressLocality">Bengaluru</span>,{" "}
                   <span itemProp="addressCountry">India</span>
                 </span>
-              </span>
+              </span>{" "}
+              · Fully remote, distributed global teams
             </p>
 
             <ul className="list-disc list-inside text-sm space-y-1 text-black">
               <li>
-                Led <strong>full-stack architecture</strong> and development across multiple{" "}
-                <strong>SaaS platforms</strong>, with primary focus on <strong>frontend systems</strong>, ensuring{" "}
-                <strong>scalability</strong>, <strong>maintainability</strong>, and <strong>performance</strong> across the entire stack.
+                Led <strong>full-stack architecture</strong> and development
+                across multiple <strong>SaaS platforms</strong>, with primary
+                focus on <strong>frontend systems</strong>, ensuring{" "}
+                <strong>scalability</strong>, <strong>maintainability</strong>,
+                and <strong>performance</strong> across the entire stack.
               </li>
               <li>
-                Architected <strong>scalable frontend systems</strong> serving thousands of concurrent users,{" "}
-                achieving <strong>40% reduction in load time</strong> and{" "}
-                <strong>60% reduction in server load</strong> through <strong>code splitting</strong>,{" "}
-                <strong>lazy loading</strong>, and <strong>caching strategies</strong>.
+                Architected <strong>scalable frontend systems</strong> serving
+                thousands of concurrent users, achieving a{" "}
+                <strong>40% reduction in load time</strong> and{" "}
+                <strong>60% reduction in server load</strong> through{" "}
+                <strong>code splitting</strong>, <strong>lazy loading</strong>,
+                and <strong>caching strategies</strong>.
               </li>
               <li>
-                Built <strong>GraphQL backends</strong> using <strong>Hasura DDN</strong> and <strong>Node.js Lambda connectors</strong> 
-                for custom business logic, including booking validation, queue calculation, and <strong>multi-tenant data isolation</strong>, 
-                with <strong>Express.js authentication services</strong> deployed on <strong>Google Cloud Run</strong>.
+                Built <strong>GraphQL backends</strong> using{" "}
+                <strong>Hasura DDN</strong> and{" "}
+                <strong>Node.js Lambda connectors</strong> for custom business
+                logic, including booking validation, queue calculation, and{" "}
+                <strong>multi-tenant data isolation</strong>, with{" "}
+                <strong>Express.js authentication services</strong> deployed on{" "}
+                <strong>Google Cloud Run</strong>.
               </li>
               <li>
-                Designed direct-to-cloud file handling with <strong>direct-to-S3 multipart uploads</strong>,{" "}
-                <strong>robust error handling</strong>, and retry mechanisms, improving upload reliability to{" "}
-                a <strong>98% success rate</strong> while significantly reducing infrastructure costs.
+                Designed direct-to-cloud file handling with{" "}
+                <strong>direct-to-S3 multipart uploads</strong>,{" "}
+                <strong>robust error handling</strong>, and retry mechanisms,
+                improving upload reliability to a{" "}
+                <strong>98% success rate</strong> while reducing infrastructure
+                costs.
               </li>
               <li>
-                Led migration from legacy <strong>Ember.js</strong> to <strong>React/TypeScript</strong>{" "}
-                micro-frontend architecture, establishing <strong>monorepo</strong> and{" "}
-                <strong>component-based architecture</strong> patterns that improved development velocity by{" "}
-                <strong>35%</strong> and reduced duplication across teams.
+                Led migration from legacy <strong>Ember.js</strong> to{" "}
+                <strong>React/TypeScript</strong> micro-frontend architecture,
+                establishing <strong>monorepo</strong> and{" "}
+                <strong>component-based architecture</strong> patterns that
+                improved development velocity by <strong>35%</strong> and reduced
+                duplication across teams.
               </li>
               <li>
-                Established comprehensive <strong>testing infrastructure</strong> using{" "}
-                <strong>Jest</strong>, <strong>React Testing Library</strong>, and <strong>Cypress</strong>,{" "}
-                achieving <strong>85%+ test coverage</strong> and reducing production bugs by{" "}
-                <strong>70%</strong> through automated <strong>CI/CD pipelines</strong>.
+                Built content-driven React UIs backed by{" "}
+                <strong>headless CMS (Contentful)</strong> via Delivery / Preview
+                / GraphQL APIs, and drove <strong>Core Web Vitals</strong>,{" "}
+                <strong>SEO</strong>, <strong>WCAG 2.1+ accessibility</strong>,
+                and <strong>localization / i18n</strong> across key journeys.
               </li>
               <li>
-                Designed and implemented <strong>reusable component library</strong> with{" "}
-                <strong>Storybook</strong> and <strong>monorepo</strong> architecture, reducing feature delivery{" "}
-                time by <strong>30%</strong> and ensuring consistent UI across products.
+                Established comprehensive <strong>testing infrastructure</strong>{" "}
+                using <strong>Jest</strong>, <strong>React Testing Library</strong>
+                , and <strong>Cypress</strong>, achieving{" "}
+                <strong>85%+ test coverage</strong> and reducing production bugs
+                by <strong>70%</strong> through automated{" "}
+                <strong>CI/CD pipelines</strong>.
               </li>
               <li>
-                Implemented real-time <strong>proctoring and monitoring</strong> experiences using{" "}
-                <strong>WebRTC</strong>, <strong>video.js</strong>, <strong>HLS streaming</strong>, and{" "}
-                <strong>WebSocket</strong>, enabling invigilators to monitor thousands of concurrent sessions{" "}
-                with low-latency video and activity streams.
+                Implemented real-time <strong>proctoring and monitoring</strong>{" "}
+                experiences using <strong>WebRTC</strong>,{" "}
+                <strong>video.js</strong>, <strong>HLS streaming</strong>, and{" "}
+                <strong>WebSocket</strong>, enabling low-latency monitoring of
+                thousands of concurrent sessions.
               </li>
               <li>
                 Built accessible, reusable <strong>rich text editing</strong> and{" "}
-                <strong>UI component libraries</strong> with <strong>Blocknote</strong>,{" "}
-                <strong>EditorJs</strong>, <strong>Shadcn/ui</strong>, and <strong>Radix UI</strong>, improving{" "}
-                content creation workflows and ensuring compliance with <strong>WCAG 2.1+</strong> accessibility standards.
+                <strong>UI component libraries</strong> with{" "}
+                <strong>BlockNote</strong>, <strong>EditorJS</strong>,{" "}
+                <strong>Shadcn/ui</strong>, and <strong>Radix UI</strong> in{" "}
+                <strong>Storybook</strong>, improving content workflows and
+                consistency across products.
               </li>
               <li>
-                Led team of <strong>7-10 engineers</strong>, establishing coding standards and conducting{" "}
-                <strong>code reviews</strong>, resulting in <strong>60% improvement in team productivity</strong>{" "}
-                and <strong>5,590 GitHub contributions</strong> in 2024 (highest in organization).
+                Led a team of <strong>7-10 engineers</strong>, establishing
+                coding standards and conducting <strong>code reviews</strong>,
+                driving a <strong>60% improvement in team productivity</strong>{" "}
+                and <strong>5,590 GitHub contributions</strong> in 2024 (highest
+                in the organization).
               </li>
               <li>
-                Collaborated cross-functionally with <strong>product managers</strong>, <strong>backend engineers</strong>,{" "}
-                <strong>UX/UI designers</strong>, and <strong>QA teams</strong> to deliver end-to-end features, ensuring{" "}
-                alignment between technical implementation and business requirements while maintaining high code quality standards.
-              </li>
-              <li>
-                Integrated <strong>AI/LLM development tools</strong> (<strong>Cursor</strong>, <strong>Codex</strong>) into development workflows, reducing development time by <strong>40%</strong> while maintaining full ownership of code quality through both <strong>manual code review</strong> and <strong>agentic review processes</strong> for AI-generated code, ensuring security, performance, and adherence to engineering standards.
+                Integrated <strong>AI/LLM development tools</strong> (Cursor,
+                Codex, Claude Code) into workflows to cut development time by{" "}
+                <strong>40%</strong>, while retaining full ownership of code
+                quality through manual and agentic{" "}
+                <strong>review of AI-generated code</strong> for security,
+                performance, and engineering standards.
               </li>
               <li>
                 Recognized as <strong>Production Engineering Champion</strong>,{" "}
-                <strong>Annual Champion</strong>, and <strong>Engineering Champion</strong>.
+                <strong>Annual Champion</strong>, and{" "}
+                <strong>Engineering Champion</strong>.
               </li>
             </ul>
           </div>
@@ -363,10 +505,8 @@ export const FullStackResume = () => {
 
         {/* Personal Projects - Full-Stack Style */}
         <section className="mb-2 pb-2 border-b border-black">
-          <h2 className="text-xl font-bold mb-1 text-black">
-            Personal Projects
-          </h2>
-          
+          <h2 className="text-xl font-bold mb-1 text-black">Personal Projects</h2>
+
           {/* Jatayat Project */}
           <div className="mb-2">
             <div className="flex flex-wrap items-baseline gap-2 mb-0.5">
@@ -374,19 +514,24 @@ export const FullStackResume = () => {
                 Jatayat - Real-Time Transportation Tracking
               </h3>
               <span className="text-xs text-black italic">
-                React Native, GraphQL, Firebase, PostgreSQL, Native Android (Kotlin)
+                React Native, GraphQL, Firebase, PostgreSQL, Native Android
+                (Kotlin)
               </span>
             </div>
             <ul className="list-disc list-inside text-sm space-y-0.5 text-black ml-2">
               <li>
-                Built <strong>full-stack real-time vehicle tracking platform</strong> with <strong>React Native</strong> mobile apps 
-                (iOS/Android), <strong>GraphQL</strong> backend, and <strong>PostgreSQL</strong> database, processing vehicle fleets with sub-second location 
-                updates using <strong>native Android geospatial modules</strong> for high-performance calculations
+                Built a <strong>full-stack real-time vehicle tracking
+                platform</strong> with <strong>React Native</strong> mobile apps
+                (iOS/Android), a <strong>GraphQL</strong> backend, and a{" "}
+                <strong>PostgreSQL</strong> database, with sub-second location
+                updates using <strong>native Android geospatial modules</strong>.
               </li>
               <li>
-                Architected <strong>native Android modules (Kotlin)</strong> for <strong>high-performance geospatial calculations </strong> 
-                with <strong>parallel batch processing</strong> using thread pool executors, supporting large-scale concurrent 
-                users with <strong>background location tracking</strong> and automatic permission management
+                Architected <strong>native Android modules (Kotlin)</strong> for
+                high-performance geospatial calculations with{" "}
+                <strong>parallel batch processing</strong> via thread pool
+                executors, <strong>background location tracking</strong>, and
+                automatic permission management.
               </li>
             </ul>
           </div>
@@ -398,19 +543,26 @@ export const FullStackResume = () => {
                 Appointment Booking System - Multi-Tenant Clinic Management
               </h3>
               <span className="text-xs text-black italic">
-                React, Module Federation, Hasura DDN, PostgreSQL, Node.js, Firebase
+                React, Module Federation, Hasura DDN, PostgreSQL, Node.js,
+                Firebase
               </span>
             </div>
             <ul className="list-disc list-inside text-sm space-y-0.5 text-black ml-2">
               <li>
-                Developed <strong>full-stack multi-tenant appointment booking system</strong> using <strong>Module Federation</strong> 
-                (Rsbuild) and <strong>Hasura DDN</strong>, implementing <strong>real-time queue management</strong> with 
-                <strong> PostgreSQL triggers</strong> for automatic position calculation and supporting high-volume concurrent bookings
+                Developed a <strong>full-stack multi-tenant appointment booking
+                system</strong> using <strong>Module Federation</strong>{" "}
+                (Rsbuild) and <strong>Hasura DDN</strong>, with{" "}
+                <strong>real-time queue management</strong> via{" "}
+                <strong>PostgreSQL triggers</strong> for automatic position
+                calculation and high-volume concurrent bookings.
               </li>
               <li>
-                Built <strong>GraphQL backend</strong> with <strong>Hasura DDN</strong> and <strong>Node.js Lambda connectors </strong> 
-                for custom business logic, including booking validation, queue calculation, and <strong>multi-tenant data isolation</strong>, 
-                with <strong>Express.js authentication service</strong> deployed on <strong>Google Cloud Run</strong>
+                Built the <strong>GraphQL backend</strong> with{" "}
+                <strong>Hasura DDN</strong> and{" "}
+                <strong>Node.js Lambda connectors</strong> for custom business
+                logic and <strong>multi-tenant data isolation</strong>, with an{" "}
+                <strong>Express.js authentication service</strong> on{" "}
+                <strong>Google Cloud Run</strong>.
               </li>
             </ul>
           </div>
@@ -419,24 +571,31 @@ export const FullStackResume = () => {
         {/* Key Achievements - Full-Stack Style */}
         <section className="mb-2 pb-2 border-b border-black">
           <h2 className="text-xl font-bold mb-1 text-black">
-            Key Achievements & Recognition
+            Key Achievements &amp; Recognition
           </h2>
           <ul className="list-disc list-inside text-sm space-y-0.5 text-black">
             <li>
-              <strong>5,590 GitHub contributions</strong> in 2024 (highest in organization), demonstrating 
-              consistent high-impact technical contributions across frontend and backend systems
+              Founded and <strong>solo-built</strong> an AI-native product
+              (React Native + web + Node.js), live on the Google Play Store.
             </li>
             <li>
-              Multiple Engineering Awards: <strong>Production Engineering Champion</strong>, <strong>Annual Champion</strong>, 
-              and <strong>Engineering Champion</strong>
+              <strong>5,590 GitHub contributions</strong> in 2024 (highest in the
+              organization), across frontend and backend systems.
             </li>
             <li>
-              Achieved <strong>40% reduction in load time</strong> and <strong>60% reduction in server load</strong> through 
-              performance optimization and architecture improvements across full-stack systems
+              Multiple Engineering Awards:{" "}
+              <strong>Production Engineering Champion</strong>,{" "}
+              <strong>Annual Champion</strong>, and{" "}
+              <strong>Engineering Champion</strong>.
             </li>
             <li>
-              Led successful migration of legacy codebase to modern React/TypeScript architecture, improving 
-              development velocity by <strong>35%</strong>
+              Achieved <strong>40% reduction in load time</strong> and{" "}
+              <strong>60% reduction in server load</strong> through performance
+              and architecture work across full-stack systems.
+            </li>
+            <li>
+              Led a legacy-to-modern React/TypeScript migration that improved
+              development velocity by <strong>35%</strong>.
             </li>
           </ul>
         </section>
@@ -476,4 +635,3 @@ export const FullStackResume = () => {
 };
 
 export default FullStackResume;
-

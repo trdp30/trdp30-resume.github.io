@@ -163,7 +163,8 @@ export const SeniorFrontendResume = () => {
             across multiple SaaS products. Deep
             experience in <strong>state management</strong> (<strong>Redux Toolkit</strong>,
             <strong> RTK Query</strong>, <strong>Context API</strong>), <strong>REST API</strong> and GraphQL
-            integration, <strong>web performance optimization</strong>, <strong>WCAG accessibility</strong>,
+            integration, <strong>web performance optimization</strong>, <strong>WCAG accessibility</strong>, <strong>SEO</strong>,
+            <strong> localization / i18n</strong>, <strong>headless CMS (Contentful)</strong>,
             and <strong>unit &amp; integration testing</strong> (<strong>Jest</strong>,
             <strong> React Testing Library</strong>, <strong>Playwright</strong>). Fluent in <strong>Git</strong>,
             <strong> CI/CD</strong>, <strong>Docker</strong>, <strong>GCP</strong>, and <strong>frontend security
@@ -213,6 +214,12 @@ export const SeniorFrontendResume = () => {
               <span className="font-semibold">Performance &amp; Accessibility:</span>{" "}
               <span itemProp="itemListElement">
                 Code Splitting, Lazy Loading, Bundle Optimization, Caching, Core Web Vitals, WCAG 2.1+ (a11y)
+              </span>
+            </p>
+            <p>
+              <span className="font-semibold">Content &amp; Internationalization:</span>{" "}
+              <span itemProp="itemListElement">
+                Contentful / headless CMS (Delivery, Preview, GraphQL APIs), Content Modeling, SEO, Localization / i18n
               </span>
             </p>
             <p>
