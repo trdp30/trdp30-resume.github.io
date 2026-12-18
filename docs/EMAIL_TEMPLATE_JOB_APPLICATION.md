@@ -79,7 +79,7 @@ subject line.
 
 Hi {{RECRUITER_NAME}},
 
-I saw your post for the {{ROLE_TITLE}} role and would like to apply. {{ONE–TWO-SENTENCE PITCH: years + core stack + your single strongest match for this role}}.
+I saw your post for the {{ROLE_TITLE}} role ({{POST_LINK}}) and would like to apply. {{ONE–TWO-SENTENCE PITCH: years + core stack + your single strongest match for this role}}.
 
 I've attached my resume — happy to share more or set up a quick call whenever convenient.
 
@@ -91,7 +91,7 @@ Trideep Kumar Das
 
 Hi Prashant,
 
-I saw your post for the React & Node.js Technical Lead role and would like to apply. I'm a full-stack engineer with 8 years across React and Node.js (Express / Fastify) who has led a team of 7–10 while staying hands-on — owning architecture, code quality and mentoring; most recently I architected and shipped a 10+ microservice platform end to end.
+I saw your post for the React & Node.js Technical Lead role (https://lnkd.in/p/d4ENkR73) and would like to apply. I'm a full-stack engineer with 8 years across React and Node.js (Express / Fastify) who has led a team of 7–10 while staying hands-on — owning architecture, code quality and mentoring; most recently I architected and shipped a 10+ microservice platform end to end.
 
 I've attached my resume — happy to share more or set up a quick call whenever convenient.
 
