@@ -72,10 +72,12 @@ Trideep Kumar Das
 ## Direct message (LinkedIn DM) — shorter variant
 
 Use this when the post says to **DM the recruiter** (no email given). Keep it to a
-few sentences — a DM is not an email. Attach the PDF resume to the message. No
-subject line.
+few sentences — a DM is not an email. Attach the PDF resume to the message. A plain
+LinkedIn DM has **no subject field** — use the subject only for an **InMail** or email.
 
 ### Template
+
+**Subject (InMail/email only):** Application — {{ROLE_TITLE}} | Trideep Das ({{YEARS}} yrs)
 
 Hi {{RECRUITER_NAME}},
 
@@ -88,6 +90,8 @@ Trideep Kumar Das
 +91 9706055724
 
 ### Filled example — React & Node.js Technical Lead (Prashant Tiwari, Dec 2026)
+
+**Subject (InMail/email only):** Application — React & Node.js Technical Lead | Trideep Das (8 yrs full-stack)
 
 Hi Prashant,
 
